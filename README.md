@@ -20,6 +20,11 @@ Application to published datasets (e.g., polymer brush environments).
 
 
 For questions or contributions, please contact:
-Jagriti Chatterjee
-📧 [jagriti3@illinois.edu]
+## Jagriti Chatterjee
+📧 jagriti3@illinois.edu
 
+## Acknowledgments
+
+This work was developed as part of the Landes Research Group  at University of Illinois (Urbana-Champaign) , under the guidance of Prof. Christy F. Landes. We gratefully acknowledge the support and collaborative environment provided by the Landes-Link Supergroup.
+
+For more about the Landes Research Group, visit: https://landesgroup.illinois.edu/ 
