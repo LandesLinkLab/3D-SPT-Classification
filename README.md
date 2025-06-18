@@ -20,7 +20,7 @@ Application to published datasets (e.g., polymer brush environments).
 
 
 For questions or contributions, please contact:
-## Jagriti Chatterjee
+Jagriti Chatterjee
 📧 jagriti3@illinois.edu
 
 ## Acknowledgments
